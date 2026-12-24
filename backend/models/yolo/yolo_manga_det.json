@@ -1,0 +1,10 @@
+{
+  "arch": "yolo11",
+  "model_file": "yolo_manga_det.onnx",
+  "imgsz": 1024,
+  "conf_threshold": 0.25,
+  "iou_threshold": 0.45,
+  "classes": [
+    "text"
+  ]
+}
